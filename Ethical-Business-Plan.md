@@ -1,4 +1,5 @@
 # Company Name
+**_TrueScan AI_**
 # Long-Term Vision Statement
 # Strategy with Ethical Impacts and Ethical Safeguards
 ## OKR 1
