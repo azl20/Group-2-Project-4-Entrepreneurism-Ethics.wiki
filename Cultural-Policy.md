@@ -1,0 +1,9 @@
+# Core Values
+We at TrueScan AI want people to know us as a careful, honest, and accuracy-driven business company. Our core values are that of integrity, transparency, fairness, user empowerment, and accountability. Integrity is an important value to us because it means our fact checking is guided by evidence and not affected by outside influences such as advertisers, social media platforms, or political groups. Transparency is something we show to our users because it increases trust in us whenever something is flagged and the reasoning of why it is flagged is supported by detailed explanations and cited sources. Fairness is about how we actively test for and correct bias so that no viewpoint is treated systematically worse by our models. User empowerment is idea where our product is used to assist and bolster our user’s critical thinking skills by not acting as a replacement for their judgment, but as a tool that teaches users how to assess the news on their own. Accountability means we accept that our decisions may cause harm if we flag something incorrectly, so we keep logs, publish summaries of our impact, and correct any errors publicly.
+# Motivation
+We are motivated by a love of informed, critical communities and a fear of unaccountable AI misinforming people all over the world. The people of TrueScan AI enjoy working with computing, journalism, and we value teams where engineers, designers, and social scientists can work together. Inside of the company, we have a focus of going to the safe and steady route, raising ethical concerns, and documenting trade-offs over certain decisions. This can lead to form habits in the company of having clear documentation, an open discussion of risks, and collaborations with external watchdogs. We want our users to view TrueScan AI as a place where technical accuracy and ethical concern are at the same standard of quality.
+# Summary
+1. Evidence-driven
+2. Transparent
+3. Fair
+4. User First
