@@ -1,1 +1,8 @@
-Welcome to the Group-2-Project-4-Entrepreneurism-Ethics wiki!
+## TrueScan AI
+# Members
+* Harrison Heiser
+* Ali Zaidi
+# Links
+* Report
+* YouTube Presentation
+* Lightning Round Presentation
