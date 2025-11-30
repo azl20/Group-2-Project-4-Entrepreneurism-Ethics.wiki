@@ -1,6 +1,14 @@
 # Company Name
 **_TrueScan AI_**
 # Long-Term Vision Statement
+## Goals
+Our main goal for TrueScan AI is to provide a resource for users to input an article where the AI scans it and lets the user know which parts of the article are factually correct and which parts are inaccurate or considered “fake news”. TrueScan will also provide advice and information to the user on what to look for when reading articles to determine whether they’re accurate or not.
+## Idea Origination
+Our group initially thought up a list of technologic ethical issues that modern society faces today. The issue of misinformation when it comes to the spread of news through social media is something that we decided to focus on. We then brainstormed together what kinds of solutions could be made to deal with misinformation where we finalized on AI that is specifically curated to read through an online news article and fact check it.
+## Purposes/Values/Mission
+The purpose of TrueScan AI is to provide users with a reliable and trustworthy AI tool that highlights the factual accuracy of the news media they read on social media platforms. The main values that we follow at this company are integrity, transparency, and accountability. These are the three main pillars that our product, TrueScan AI, stands on so that users can trust our results without worrying about whether the information the AI states also has to be fact checked.
+## Key Questions
+The main question that everyone would most likely ask about our startup, is why do we need to exist as a company? And the answer to that is simple: We live in a time where misinformation has been at an all time high with no safe guards that let people know how accurate the information they’re reading from is. TruescanAI provides a solution to combat misinformation and to educate people on what to look for when reading news articles.
 # Strategy with Ethical Impacts and Ethical Safeguards
 ## OKR 1
 ### Objective and Key Result
