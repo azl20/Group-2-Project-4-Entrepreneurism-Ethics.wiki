@@ -1,0 +1,9 @@
+1. Anon. 2025. Social Media and News Fact sheet. (September 2025). Retrieved October 13, 2025 from https://www.pewresearch.org/journalism/fact-sheet/social-media-and-news-fact-sheet/#:~:text=Digital%20sources%20have%20become%20an,over%20the%20last%20few%20years
+2. Peter Suciu. 2023. X is the biggest source of fake news and disinformation, Eu warns. (October 2023). Retrieved October 13, 2025 from https://www.forbes.com/sites/petersuciu/2023/09/26/x-is-the-biggest-source-of-fake-news-and-disinformation-eu-warns/
+3. Rebecca Coombes and Madlen Davies. 2022. Facebook versus the BMJ: When fact checking goes wrong. BMJ (January 2022). DOI:http://dx.doi.org/10.1136/bmj.o95 
+4. Rosalie Chan. The Cambridge analytica whistleblower explains how the firm used Facebook data to sway elections. Retrieved October 13, 2025 from https://www.businessinsider.com/cambridge-analytica-whistleblower-christopher-wylie-facebook-data-2019-10
+5. Anon. 2024. Bartz v. anthropic PBC, 3:24-cv-05417 – courtlistener.com. (August 2024). Retrieved September 23, 2025 from https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/
+6. Brundage, M. (2020) Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims. doi:https://doi.org/10.48550/arXiv.2004.07213. 
+7. Anon. 2021. Facebook revelations: What is in cache of internal documents? (October 2021). Retrieved November 29, 2025 from https://www.theguardian.com/technology/2021/oct/25/facebook-revelations-from-misinformation-to-mental-health
+https://www.courtlistener.com/docket/69058235/bartz-v-anthropic-pbc/
+8. Terrence Neumann, Maria De-Arteaga, and Sina Fazelpour. 2022. Justice in misinformation detection systems: An analysis of algorithms, stakeholders, and potential harms. 2022 ACM Conference on Fairness Accountability and Transparency (June 2022), 1504–1515. DOI:http://dx.doi.org/10.1145/3531146.3533205 
