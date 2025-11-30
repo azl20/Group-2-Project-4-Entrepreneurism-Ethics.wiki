@@ -3,6 +3,6 @@
 * Harrison Heiser
 * Ali Zaidi
 # Links
-Report
-YouTube Presentation
-Lightning Round Presentation
+* Report
+* YouTube Presentation
+* Lightning Round Presentation
