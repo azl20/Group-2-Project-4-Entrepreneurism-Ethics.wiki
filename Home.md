@@ -1,8 +1,8 @@
-## TrueScan AI
-# Members
+# TrueScan AI
+## Members
 * Harrison Heiser
 * Ali Zaidi
-# Links
+## Links
 * Report
 * YouTube Presentation
 * Lightning Round Presentation
