@@ -1,4 +1,3 @@
-# TrueScan AI
 # Members
 * Harrison Heiser
 * Ali Zaidi
